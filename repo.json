@@ -18,6 +18,7 @@
             "Achievement",
             "Cosmetic",
             "UI"
-        ]
+        ],
+        "IconUrl": "https://raw.githubusercontent.com/megurte/NiceTitle/master/Icon/icon.png"
     }
 ]
